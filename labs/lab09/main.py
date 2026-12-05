@@ -1,5 +1,4 @@
-# Starting file for LAB 9
-# Include your course number, student first and last name, and date in the comment header
+# CS 31 12/05/2026, Malachi Graveley 
 
 def main():
     print("Account Validation Program")
